@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:10:22+00:00",
+ "generated": "2026-12-03T08:49:29+00:00",
  "basis": {
   "arb": {
    "n": 29,
@@ -7,9 +7,9 @@
    "factor": 0.838
   },
   "bracket": {
-   "n": 76,
-   "delivered": 0.164,
-   "factor": 0.401
+   "n": 78,
+   "delivered": 0.134,
+   "factor": 0.374
   },
   "cross": {
    "n": 21,
@@ -17,9 +17,9 @@
    "factor": 0.588
   },
   "ensemble": {
-   "n": 230,
-   "delivered": 0.13,
-   "factor": 0.23
+   "n": 233,
+   "delivered": 0.147,
+   "factor": 0.244
   },
   "ensemble_mixed": {
    "n": 1,
@@ -27,9 +27,9 @@
    "factor": 0.968
   },
   "extreme": {
-   "n": 44,
+   "n": 49,
    "delivered": 0.0,
-   "factor": 0.405
+   "factor": 0.38
   },
   "history": {
    "n": 81,
