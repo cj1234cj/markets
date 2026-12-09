@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:24:12+00:00",
+ "generated": "2026-12-09T12:28:48+00:00",
  "basis": {
   "arb": {
    "n": 29,
@@ -7,9 +7,9 @@
    "factor": 0.838
   },
   "bracket": {
-   "n": 80,
-   "delivered": 0.239,
-   "factor": 0.446
+   "n": 83,
+   "delivered": 0.258,
+   "factor": 0.455
   },
   "cross": {
    "n": 21,
@@ -17,9 +17,9 @@
    "factor": 0.588
   },
   "ensemble": {
-   "n": 249,
-   "delivered": 0.266,
-   "factor": 0.345
+   "n": 256,
+   "delivered": 0.289,
+   "factor": 0.363
   },
   "ensemble_mixed": {
    "n": 1,
