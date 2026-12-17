@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T14:10:36+00:00",
+ "generated": "2026-12-17T22:41:49+00:00",
  "fitted": true,
- "events": 116,
- "temperature": 1.0098,
+ "events": 117,
+ "temperature": 1.0119,
  "weights": {
-  "market": 0.5008,
-  "polymarket": 0.0938,
-  "kalshi_history": 0.0247,
-  "kalshi_recent3": 0.0324,
-  "peers_season": 0.0205,
-  "news": 0.0948
+  "market": 0.5018,
+  "polymarket": 0.0936,
+  "kalshi_history": 0.0245,
+  "kalshi_recent3": 0.0345,
+  "peers_season": 0.0204,
+  "news": 0.0924
  },
  "prior": {
   "market": 0.5,
